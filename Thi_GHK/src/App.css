@@ -48,9 +48,6 @@ body {
   font-weight: bold;
 }
 
-.nut li {
-  cursor: pointer;
-}
 
 .hinh_anh {
   display: grid;
@@ -87,7 +84,6 @@ body {
   font-size: 3rem;
   color: #4e342e;
   margin-bottom: 40px;
-  font-family: 'Cursive', serif;
 }
 
 .menu_grid {
